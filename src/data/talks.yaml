@@ -1,3 +1,18 @@
+- id: brainbodyfm2026
+  year: 2026
+  short: NeurIPS WS
+  date:
+    en: "Dec 2026"
+    ja: "2026年12月"
+  format: poster
+  title: "Training-Target Spectra Induce Graded Shrinkage in Brain Decoder Predictions"
+  authors: ["Kenya Otsuka", "Yoshihiro Nagano", "Yukiyasu Kamitani"]
+  event:
+    en: "NeurIPS 2026 Workshop on Foundation Models for the Brain and Body"
+  links:
+    - label: OpenReview
+      url: https://openreview.net/forum?id=SJWNWgPcgI
+
 - id: jnns2024
   year: 2024
   short: JNNS
