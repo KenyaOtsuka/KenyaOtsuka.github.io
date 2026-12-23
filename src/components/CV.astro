@@ -12,6 +12,7 @@ const s = t[lang];
 
 const byYearDesc = <T extends { data: { year: number } }>(a: T, b: T) => b.data.year - a.data.year;
 const education = await getCollection('education');
+const experience = await getCollection('experience');
 const pubs = (await getCollection('publications')).sort(byYearDesc);
 const mainPubs = pubs.filter((p) => p.data.type === 'journal' || p.data.type === 'conference');
 const otherPubs = pubs.filter((p) => p.data.type === 'workshop' || p.data.type === 'preprint');
@@ -35,6 +36,17 @@ const software = await getCollection('software');
             {pick(e.data.degree, lang)}<br />{pick(e.data.institution, lang)}
             {e.data.note && <span class="note">{pick(e.data.note, lang)}</span>}
           </span>
+        </li>
+      ))}
+    </ul>
+  </Section>
+
+  <Section id="experience" label={s.sections.experience}>
+    <ul class="rows">
+      {experience.map((x) => (
+        <li class="row">
+          <span class="k">{pick(x.data.period, lang)}</span>
+          <span class="v">{pick(x.data.role, lang)}<br />{pick(x.data.org, lang)}</span>
         </li>
       ))}
     </ul>

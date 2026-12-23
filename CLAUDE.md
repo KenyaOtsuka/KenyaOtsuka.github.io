@@ -50,6 +50,7 @@ an AI assistant on the owner's instructions; these rules keep that safe and pred
 | Awards, grants, reviewing | `src/data/awards.yaml` |
 | Software (CV page only) | `src/data/software.yaml` |
 | Education | `src/data/education.yaml` |
+| Experience: internships etc. (CV page only; organization, role and period, no project details) | `src/data/experience.yaml` |
 | Colours, fonts, spacing | `src/styles/global.css` |
 | Page structure | `src/components/Home.astro`, `src/components/CV.astro`, `src/layouts/Base.astro` |
 | Field definitions and validation | `src/content.config.ts` |

@@ -1,0 +1,21 @@
+- id: hitachi-2026
+  period:
+    en: "Nov – Dec 2026"
+    ja: "2026年11月 – 2026年12月"
+  role:
+    en: "Research Intern"
+    ja: "研究インターン"
+  org:
+    en: "Research & Development Group, Hitachi, Ltd."
+    ja: "株式会社日立製作所 研究開発グループ"
+
+- id: atr
+  period:
+    en: "Jun 2024 – present"
+    ja: "2024年6月 – 現在"
+  role:
+    en: "Research Intern"
+    ja: "研究実習生"
+  org:
+    en: "Advanced Telecommunications Research Institute International (ATR)"
+    ja: "株式会社国際電気通信基礎技術研究所（ATR）"

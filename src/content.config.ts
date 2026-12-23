@@ -74,4 +74,15 @@ const education = defineCollection({
   }),
 });
 
-export const collections = { publications, talks, awards, software, education };
+// Research internships and similar positions (CV page only).
+// Organization, role and period only: no project details.
+const experience = defineCollection({
+  loader: file('src/data/experience.yaml'),
+  schema: z.object({
+    period: bi,
+    role: bi,
+    org: bi,
+  }),
+});
+
+export const collections = { publications, talks, awards, software, education, experience };
