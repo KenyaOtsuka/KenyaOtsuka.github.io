@@ -9,6 +9,9 @@
   authors: ["Kenya Otsuka", "Yoshihiro Nagano", "Yukiyasu Kamitani"]
   event:
     en: "NeurIPS 2026 Workshop on Foundation Models for the Brain and Body"
+  note:
+    en: "Peer-reviewed"
+    ja: "査読あり"
   links:
     - label: OpenReview
       url: https://openreview.net/forum?id=SJWNWgPcgI
